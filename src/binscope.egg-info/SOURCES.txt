@@ -1,0 +1,7 @@
+README.md
+setup.py
+src/binscope.egg-info/PKG-INFO
+src/binscope.egg-info/SOURCES.txt
+src/binscope.egg-info/dependency_links.txt
+src/binscope.egg-info/entry_points.txt
+src/binscope.egg-info/top_level.txt
